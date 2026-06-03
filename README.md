@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="mailto:viveksingh8290@gmail.com"><img src="https://img.shields.io/badge/Email-viveksingh8290%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Vivek%20Kumar%20Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/viveksingh8290"><img src="https://img.shields.io/badge/LinkedIn-Vivek%20Kumar%20Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/viveksingh8290"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Location-New%20Delhi%2C%20India-FF6B6B?style=flat-square&logo=googlemaps&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=viveksingh&color=00D9FF&style=flat-square&label=Profile+Views" />
 </p>
