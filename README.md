@@ -179,7 +179,8 @@ Real-time product customization platform for headstone design and purchase.
 
 | Period | Role | Company |
 |--------|------|---------|
-| **Aug 2021 – Present** | UI Developer (Team Leader) | Innefu Labs Pvt Ltd, New Delhi |
+| **Aug 2026 – Present** | SCP - Level 4 (UI Team Lead) | Ally Wiredsoft Solutions, New Delhi |
+| **Aug 2021 – Aug 2026** | UI Developer (Team Leader) | Innefu Labs Pvt Ltd, New Delhi |
 | **May 2020 – Jul 2021** | Security Analyst | Aspirify Enterprises, New Delhi |
 | **Nov 2017 – May 2020** | Full Stack Developer | Xpertyst, Jaipur |
 
